@@ -34,6 +34,8 @@ Siden ligger på https://vr-lounge.coplay.law (GitHub Pages fra `main`). Domæne
 node server.mjs
 ```
 
+Serveren udleverer kun det, siden selv henter: `index.html`, `src`, `assets` og `tools/sounds.json`. Skal siden hente en ny mappe eller fil, skal den også på listen øverst i [server.mjs](server.mjs).
+
 Åbn http://localhost:8080. I en almindelig browser trækker du i baggrunden for at kigge rundt, trækker i tingene for at flytte og kaste dem og bruger scrollhjulet til at flytte en ting frem og tilbage. Højreklik eller mellemrum, mens du holder kameraet, tager et billede.
 
 ## Kør på et Quest-headset via USB
